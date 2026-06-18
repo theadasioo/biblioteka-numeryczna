@@ -1,0 +1,7 @@
+4
+2
+tests/test_aproksymacja_ok.txt
+2
+4
+t
+0

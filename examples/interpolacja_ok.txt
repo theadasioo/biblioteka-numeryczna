@@ -1,0 +1,6 @@
+1
+1
+tests\test_interpolacja_ok.txt
+6.1
+
+0

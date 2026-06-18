@@ -1,0 +1,3 @@
+4
+2
+tests/test_calkowanie_false.txt

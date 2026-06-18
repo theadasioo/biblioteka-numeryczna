@@ -1,0 +1,12 @@
+Jak uruchomic:
+program.exe < tests/interpolation_lagrange_ok.txt
+program.exe < tests/interpolation_lagrange_fail.txt
+program.exe < tests/interpolation_newton_ok.txt
+program.exe < tests/interpolation_newton_fail.txt
+
+Plik danych dla poprawnych testow:
+data/interpolation_points.txt
+
+W testach poprawnych program wybiera interpolacje, potem Lagrange albo Newton,
+podaje sciezke do pliku z punktami, wartosc x oraz Enter dla pominięcia CSV.
+W testach blednych podana jest nieistniejaca sciezka do pliku.

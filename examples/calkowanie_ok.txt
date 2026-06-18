@@ -1,0 +1,8 @@
+3
+1
+5
+tests/test_calkowanie_ok.txt
+2
+50
+2
+0
